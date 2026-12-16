@@ -1,3 +1,22 @@
 __pycache__/
 .pytest_cache/
 .venv/
+
+# Local research inputs and outputs
+/data/
+/raw/
+/work/
+/runs/
+*.atr
+*.dat
+*.hea
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.log
+.env
+.rr-cache/
+.ruff_cache/
+predictions.csv

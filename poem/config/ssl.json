@@ -1,0 +1,86 @@
+{
+  "arms": {
+    "JOINT_40_REFERENCE": {},
+    "TIME_ONLY_40": {
+      "hop": 10,
+      "time_only": true,
+      "freq_only": false,
+      "latent": true,
+      "wave": true,
+      "wave_weight": 0.1
+    },
+    "FREQ_ONLY_40": {
+      "hop": 10,
+      "time_only": false,
+      "freq_only": true,
+      "latent": true,
+      "wave": true,
+      "wave_weight": 0.1
+    },
+    "WAVE_ONLY_40": {
+      "hop": 10,
+      "time_only": false,
+      "freq_only": false,
+      "latent": false,
+      "wave": true,
+      "wave_weight": 0.1
+    },
+    "LATENT_ONLY_40": {
+      "hop": 10,
+      "time_only": false,
+      "freq_only": false,
+      "latent": true,
+      "wave": false,
+      "wave_weight": 0.0
+    },
+    "JOINT_W05": {
+      "hop": 10,
+      "time_only": false,
+      "freq_only": false,
+      "latent": true,
+      "wave": true,
+      "wave_weight": 0.5
+    },
+    "JOINT_40_SEED2": {
+      "hop": 10,
+      "time_only": false,
+      "freq_only": false,
+      "latent": true,
+      "wave": true,
+      "wave_weight": 0.1,
+      "ssl_seed": 13012,
+      "data_seed": 31012,
+      "mask_seed": 41012
+    },
+    "JOINT_40_SEED3": {
+      "hop": 10,
+      "time_only": false,
+      "freq_only": false,
+      "latent": true,
+      "wave": true,
+      "wave_weight": 0.1,
+      "ssl_seed": 13013,
+      "data_seed": 31013,
+      "mask_seed": 41013
+    }
+  },
+  "ssl": {
+    "seed": 13011,
+    "data_seed": 31011,
+    "steps": 320000,
+    "effective_batch": 128,
+    "lr": 0.0003,
+    "final_lr": 3e-06,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "weight_decay": 0.01,
+    "warmup": 5000,
+    "gradient_clip": 1.0
+  },
+  "mask": {
+    "seed": 41011
+  },
+  "successful_updates": 160000
+}
